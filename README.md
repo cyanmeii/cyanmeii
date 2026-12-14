@@ -48,23 +48,16 @@
 class CyanMeii:
     def __init__(self):
         self.learning = [
-            "Python",
-            "C++",
-            "C#",
-            ".NET",
-            "Unity",
-            "Git",
+            "Strengthening programming fundamentals",
+            "Exploring different programming languages",
+            "Learning C# and the .NET ecosystem",
+            "Experimenting with Unity and game development"
         ]
 ```
 
-- Strengthening programming fundamentals.
-- Exploring different programming languages.
-- Learning C# and the .NET ecosystem.
-- Experimenting with Unity and game development.
-
 ---
 
-## `04 // GITHUB STATISTICS` — Статистика
+## `GITHUB STATISTICS`
 
 | GitHub Stats | Top Languages |
 |:--:|:--:|
@@ -80,7 +73,7 @@ I'm building my project portfolio. This section will grow as I publish more repo
 > `[ MORE PROJECTS COMING SOON ]`  
 
 <!--
-When you have a project to feature, copy this template and replace PROJECT_NAME and REPOSITORY_NAME:
+PROJECT_NAME and REPOSITORY_NAME:
 
 [![Project](https://github-readme-stats.vercel.app/api/pin/?username=cyanmeii&repo=REPOSITORY_NAME&hide_border=true&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9&icon_color=22D3EE)](https://github.com/cyanmeii/REPOSITORY_NAME)
 -->
